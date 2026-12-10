@@ -1,0 +1,449 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajustes y Apartados — Naranja Finanzas</title>
+  <link rel="manifest" href="../../manifest.json">
+  <meta name="theme-color" content="#FF6B2B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF6B2B',
+        'on-primary': '#111111',
+        'primary-container': '#4A1C08',
+        'on-primary-container': '#FFB59A',
+        'accent': '#FF6B2B',
+        'on-accent': '#111111',
+        'secondary': '#A3A3A3',
+        'on-secondary': '#111111',
+        'secondary-container': '#262626',
+        'on-secondary-container': '#E5E5E5',
+        'tertiary': '#71D2FF',
+        'on-tertiary': '#003547',
+        'tertiary-container': '#003648',
+        'on-tertiary-container': '#C0E8FF',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#0B3B1E',
+        'on-success-container': '#BBF7D0',
+        'error': '#FF6B6B',
+        'on-error': '#3B0606',
+        'error-container': '#4D1010',
+        'on-error-container': '#FFDAD6',
+        'background': '#111111',
+        'on-background': '#FFFFFF',
+        'surface': '#111111',
+        'surface-container-lowest': '#181818',
+        'surface-container-low': '#1F1F1F',
+        'surface-container': '#282828',
+        'surface-container-high': '#333333',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B3B3B3',
+        'outline': '#7A7A7A',
+        'outline-variant': '#383838',
+        'inverse-surface': '#FFFFFF',
+        'inverse-on-surface': '#111111',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Gilda Display"', 'sans-serif'],
+        'headline': ['"Gilda Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&amp;family=Inter:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col relative pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top Cosmic Orange Dark Wash -->
+    <div class="bg-gradient-to-b from-primary-container/35 via-surface-container-low to-surface px-page-margin pt-gutter-lg pb-gutter-md">
+      <!-- App Header -->
+      <header class="flex items-center justify-between gap-gutter-sm mb-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-3 h-3 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Naranja</span>
+        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">DIC 2026</span>
+      </header>
+
+      <!-- Hero Title -->
+      <section aria-labelledby="settings-title" class="flex flex-col gap-gutter-xs mb-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          Personaliza tus sobres y datos locales
+        </p>
+        <h1 id="settings-title" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface">
+          Ajustes
+        </h1>
+      </section>
+
+      <!-- Primary CTA: Nuevo Apartado -->
+      <button id="open-new-apartado-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded-full bg-inverse-surface text-inverse-on-surface px-5 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary focus-visible:outline-2 focus-visible:outline-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">Crear nuevo apartado</span>
+      </button>
+    </div>
+
+    <!-- Main Content -->
+    <main class="px-page-margin pt-gutter-sm flex flex-col gap-gutter-lg flex-1">
+      <!-- Apartados Management -->
+      <section aria-labelledby="apartados-mgmt-title" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 id="apartados-mgmt-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+            Apartados activos
+          </h2>
+          <span id="apartados-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">
+            4
+          </span>
+        </div>
+
+        <ul id="apartados-manage-list" class="divide-y divide-outline-variant/40 rounded-xl bg-surface-container-lowest border border-outline-variant/40 px-gutter-md">
+          <!-- Populated by JS -->
+        </ul>
+      </section>
+
+      <!-- Respaldo Local -->
+      <section aria-labelledby="backup-title" class="flex flex-col gap-gutter-sm">
+        <h2 id="backup-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+          Respaldo local
+        </h2>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface-container-low p-gutter-md border border-outline-variant/40 flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Copia de seguridad en JSON</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+              Tus datos viven en este teléfono. Copia tu respaldo para guardarlo en Notas o Archivos, o pégalo para restaurar.
+            </p>
+          </header>
+
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <button id="copy-backup-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-surface-container text-on-surface px-4 py-2.5 font-label text-label-lg hover:bg-surface-container-high">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+              <span data-design-text-token="label-lg">Copiar</span>
+            </button>
+            <button id="open-restore-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-surface-container text-on-surface px-4 py-2.5 font-label text-label-lg hover:bg-surface-container-high">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">restore</span>
+              <span data-design-text-token="label-lg">Restaurar</span>
+            </button>
+          </div>
+
+          <p id="backup-feedback" data-design-text-token="body-sm" class="font-body text-body-sm text-primary hidden"></p>
+        </article>
+      </section>
+
+      <!-- Destructive Reset -->
+      <section class="pt-gutter-xs">
+        <button id="reset-demo-btn" type="button" class="w-full rounded-full bg-error-container text-on-error-container px-5 py-2.5 font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Restablecer datos de ejemplo</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Navigation (Shared 3-Tab Shell) -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 left-0 right-0 z-20 px-page-margin pb-gutter-md pt-gutter-xs bg-surface/95 border-t border-outline-variant/30 max-w-md mx-auto">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+        <div role="tablist" aria-label="Vistas principales" class="grid grid-cols-3 gap-gutter-xs rounded-full bg-surface-container-low p-1 border border-outline-variant/40">
+          <a role="tab" id="tab-resumen" aria-selected="false" href="index.html" class="flex items-center justify-center gap-gutter-xs rounded-full text-on-surface-variant py-2.5 px-2 font-label text-body-sm transition-colors duration-state-change ease-state-change hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="body-sm">Resumen</span>
+          </a>
+          <a role="tab" id="tab-historial" aria-selected="false" href="historial.html" class="flex items-center justify-center gap-gutter-xs rounded-full text-on-surface-variant py-2.5 px-2 font-label text-body-sm transition-colors duration-state-change ease-state-change hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="body-sm">Historial</span>
+          </a>
+          <a role="tab" id="tab-ajustes" aria-selected="true" href="ajustes.html" class="flex items-center justify-center gap-gutter-xs rounded-full bg-inverse-surface text-inverse-on-surface py-2.5 px-2 font-label text-body-sm transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+            <span data-design-text-token="body-sm">Ajustes</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Modal: Crear Apartado -->
+    <dialog id="apartado-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="apartado-modal-title" class="rounded-xl bg-surface-container-lowest text-on-surface p-gutter-lg w-full max-w-sm border border-outline-variant/40 backdrop:bg-inverse-surface/40 m-auto">
+      <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+        <h2 id="apartado-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+          Nuevo apartado
+        </h2>
+        <button id="close-apartado-modal" type="button" aria-label="Cerrar diálogo" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <form id="apartado-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Nombre del apartado</span>
+          <input id="ap-name" type="text" required placeholder="Ej. Mascotas, Gimnasio..." class="rounded-md border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-0">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Presupuesto mensual ($ MXN)</span>
+          <input id="ap-budget" type="number" min="1" step="1" required placeholder="2000" class="rounded-md border border-outline-variant bg-surface px-3 py-2.5 font-title text-title-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Método habitual</span>
+          <select id="ap-preferred" class="rounded-md border border-outline-variant bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-0">
+            <option value="Tarjeta">Tarjeta</option>
+            <option value="Efectivo">Efectivo</option>
+            <option value="Mixto">Mixto</option>
+          </select>
+        </label>
+        <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+          <button id="cancel-apartado-btn" type="button" class="rounded-full bg-surface-container text-on-surface px-5 py-2.5 font-label text-label-lg">Cancelar</button>
+          <button type="submit" class="rounded-full bg-inverse-surface text-inverse-on-surface px-5 py-2.5 font-label text-label-lg hover:bg-primary">Guardar</button>
+        </footer>
+      </form>
+    </dialog>
+
+    <!-- Modal: Restaurar JSON -->
+    <dialog id="restore-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="restore-modal-title" class="rounded-xl bg-surface-container-lowest text-on-surface p-gutter-lg w-full max-w-sm border border-outline-variant/40 backdrop:bg-inverse-surface/40 m-auto">
+      <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+        <h2 id="restore-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+          Restaurar respaldo
+        </h2>
+        <button id="close-restore-modal" type="button" aria-label="Cerrar diálogo" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <form id="restore-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Pega aquí tu respaldo JSON</span>
+          <textarea id="restore-json" rows="4" required placeholder="{&#34;tarjeta&#34;:...}" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-mono text-mono-sm text-on-surface focus:border-primary focus:ring-0"></textarea>
+        </label>
+        <footer class="flex items-center justify-end gap-gutter-sm">
+          <button id="cancel-restore-btn" type="button" class="rounded-full bg-surface-container text-on-surface px-5 py-2.5 font-label text-label-lg">Cancelar</button>
+          <button type="submit" class="rounded-full bg-inverse-surface text-inverse-on-surface px-5 py-2.5 font-label text-label-lg hover:bg-primary">Importar</button>
+        </footer>
+      </form>
+    </dialog>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'naranja_finanzas_v1';
+      const defaultState = {
+        tarjeta: 11340.00,
+        efectivo: 3480.00,
+        apartados: [
+          { id: 'Gastos Fijos', icon: 'home', balance: 5800.00, budget: 6500.00, preferred: 'Tarjeta' },
+          { id: 'Súper', icon: 'shopping_basket', balance: 2450.00, budget: 3500.00, preferred: 'Mixto' },
+          { id: 'Ocio', icon: 'local_cafe', balance: 1190.00, budget: 2000.00, preferred: 'Efectivo' },
+          { id: 'Fondo Emergencia', icon: 'shield', balance: 5380.00, budget: 6000.00, preferred: 'Tarjeta' }
+        ],
+        transactions: [
+          { id: 1, type: 'gasto', concept: 'Mercado San Juan', amount: 420.00, method: 'efectivo', apartado: 'Súper', date: '10 DIC · 11:20' },
+          { id: 2, type: 'gasto', concept: 'Gasolina Shell', amount: 650.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '09 DIC · 18:45' },
+          { id: 3, type: 'ingreso', concept: 'Pago proyecto diseño', amount: 12000.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '08 DIC · 10:15' },
+          { id: 4, type: 'gasto', concept: 'Café Punta del Cielo', amount: 145.00, method: 'efectivo', apartado: 'Ocio', date: '07 DIC · 16:30' },
+          { id: 5, type: 'gasto', concept: 'Internet fibra óptica', amount: 590.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '05 DIC · 09:00' }
+        ]
+      };
+
+      function loadState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(defaultState));
+      }
+
+      function saveState(next) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+        } catch (e) {}
+      }
+
+      function formatMXN(num) {
+        return '$' + Number(num).toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      }
+
+      let state = loadState();
+      const listEl = document.getElementById('apartados-manage-list');
+      const countEl = document.getElementById('apartados-count');
+      const feedbackEl = document.getElementById('backup-feedback');
+      const apModal = document.getElementById('apartado-modal');
+      const restoreModal = document.getElementById('restore-modal');
+
+      function showFeedback(msg) {
+        feedbackEl.textContent = msg;
+        feedbackEl.classList.remove('hidden');
+      }
+
+      function render() {
+        countEl.textContent = String(state.apartados.length);
+        listEl.innerHTML = '';
+        state.apartados.forEach((ap, idx) => {
+          const li = document.createElement('li');
+          li.className = 'py-gutter-md flex items-center justify-between gap-gutter-sm';
+          li.innerHTML = `
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <div class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">${ap.icon || 'category'}</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">${ap.id}</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">
+                  ${ap.preferred} · Meta ${formatMXN(ap.budget)}
+                </p>
+              </div>
+            </div>
+            <button type="button" data-idx="${idx}" aria-label="Eliminar ${ap.id}" class="delete-ap-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface-variant hover:text-error">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>
+            </button>
+          `;
+          listEl.appendChild(li);
+        });
+
+        document.querySelectorAll('.delete-ap-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = parseInt(btn.dataset.idx, 10);
+            if (state.apartados.length <= 1) return;
+            state.apartados.splice(idx, 1);
+            saveState(state);
+            render();
+          });
+        });
+      }
+
+      document.getElementById('open-new-apartado-btn').addEventListener('click', () => apModal.showModal());
+      document.getElementById('close-apartado-modal').addEventListener('click', () => apModal.close());
+      document.getElementById('cancel-apartado-btn').addEventListener('click', () => apModal.close());
+
+      document.getElementById('apartado-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('ap-name').value.trim();
+        const budget = parseFloat(document.getElementById('ap-budget').value);
+        const preferred = document.getElementById('ap-preferred').value;
+        if (!name || !budget || budget <= 0) return;
+        state.apartados.push({
+          id: name,
+          icon: 'folder',
+          balance: budget,
+          budget: budget,
+          preferred: preferred
+        });
+        saveState(state);
+        render();
+        document.getElementById('apartado-form').reset();
+        apModal.close();
+      });
+
+      document.getElementById('copy-backup-btn').addEventListener('click', () => {
+        const json = JSON.stringify(state);
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(json);
+          }
+          showFeedback('Respaldo copiado al portapapeles.');
+        } catch (e) {
+          showFeedback('No se pudo copiar automáticamente.');
+        }
+      });
+
+      document.getElementById('open-restore-btn').addEventListener('click', () => restoreModal.showModal());
+      document.getElementById('close-restore-modal').addEventListener('click', () => restoreModal.close());
+      document.getElementById('cancel-restore-btn').addEventListener('click', () => restoreModal.close());
+
+      document.getElementById('restore-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        try {
+          const parsed = JSON.parse(document.getElementById('restore-json').value.trim());
+          if (parsed && Array.isArray(parsed.apartados)) {
+            state = parsed;
+            saveState(state);
+            render();
+            restoreModal.close();
+            showFeedback('Datos restaurados correctamente.');
+          }
+        } catch (err) {
+          showFeedback('El texto JSON no es válido.');
+        }
+      });
+
+      document.getElementById('reset-demo-btn').addEventListener('click', () => {
+        state = JSON.parse(JSON.stringify(defaultState));
+        saveState(state);
+        render();
+        showFeedback('Datos de ejemplo restablecidos.');
+      });
+
+      render();
+
+      try {
+        if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+          navigator.serviceWorker.register('../../sw.js');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial de Movimientos — Naranja Finanzas</title>
+  <link rel="manifest" href="../../manifest.json">
+  <meta name="theme-color" content="#FF6B2B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF6B2B',
+        'on-primary': '#111111',
+        'primary-container': '#4A1C08',
+        'on-primary-container': '#FFB59A',
+        'accent': '#FF6B2B',
+        'on-accent': '#111111',
+        'secondary': '#A3A3A3',
+        'on-secondary': '#111111',
+        'secondary-container': '#262626',
+        'on-secondary-container': '#E5E5E5',
+        'tertiary': '#71D2FF',
+        'on-tertiary': '#003547',
+        'tertiary-container': '#003648',
+        'on-tertiary-container': '#C0E8FF',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#0B3B1E',
+        'on-success-container': '#BBF7D0',
+        'error': '#FF6B6B',
+        'on-error': '#3B0606',
+        'error-container': '#4D1010',
+        'on-error-container': '#FFDAD6',
+        'background': '#111111',
+        'on-background': '#FFFFFF',
+        'surface': '#111111',
+        'surface-container-lowest': '#181818',
+        'surface-container-low': '#1F1F1F',
+        'surface-container': '#282828',
+        'surface-container-high': '#333333',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#B3B3B3',
+        'outline': '#7A7A7A',
+        'outline-variant': '#383838',
+        'inverse-surface': '#FFFFFF',
+        'inverse-on-surface': '#111111',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Gilda Display"', 'sans-serif'],
+        'headline': ['"Gilda Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&amp;family=Inter:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col relative pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top Cosmic Orange Dark Wash -->
+    <div class="bg-gradient-to-b from-primary-container/35 via-surface-container-low to-surface px-page-margin pt-gutter-lg pb-gutter-md">
+      <!-- App Header -->
+      <header class="flex items-center justify-between gap-gutter-sm mb-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-3 h-3 rounded-full bg-accent inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Naranja</span>
+        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">DIC 2026</span>
+      </header>
+
+      <!-- Hero Title -->
+      <section aria-labelledby="history-title" class="flex flex-col gap-gutter-xs mb-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          Ingresos y gastos registrados
+        </p>
+        <h1 id="history-title" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface">
+          Historial
+        </h1>
+      </section>
+
+      <!-- Ingresos vs Gastos Summary -->
+      <section aria-label="Resumen de movimientos" class="grid grid-cols-2 items-stretch gap-gutter-sm">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="filled" class="h-full rounded-xl bg-surface-container-lowest p-gutter-md border border-outline-variant/40 flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ingresos</span>
+            <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">south_west</span>
+          </header>
+          <p id="income-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-success tabular-nums">
+            +$12,000.00
+          </p>
+        </article>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="filled" class="h-full rounded-xl bg-surface-container-lowest p-gutter-md border border-outline-variant/40 flex flex-col justify-between gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Gastos</span>
+            <span class="material-symbols-outlined text-title-md text-error" aria-hidden="true">north_east</span>
+          </header>
+          <p id="expense-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-error tabular-nums">
+            -$1,805.00
+          </p>
+        </article>
+      </section>
+    </div>
+
+    <!-- Main Content: Filters & List -->
+    <main class="px-page-margin pt-gutter-sm flex flex-col gap-gutter-md flex-1">
+      <!-- Filter Chips -->
+      <section aria-label="Filtros de historial" class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+        <button data-filter="todos" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip shrink-0 inline-flex items-center rounded-full bg-inverse-surface text-inverse-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Todos</span>
+        </button>
+        <button data-filter="tarjeta" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center rounded-full bg-surface-container text-on-surface-variant px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-high">
+          <span data-design-text-token="label-lg">Tarjeta</span>
+        </button>
+        <button data-filter="efectivo" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center rounded-full bg-surface-container text-on-surface-variant px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-high">
+          <span data-design-text-token="label-lg">Efectivo</span>
+        </button>
+        <button data-filter="ingreso" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center rounded-full bg-surface-container text-on-surface-variant px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-high">
+          <span data-design-text-token="label-lg">Ingresos</span>
+        </button>
+        <button data-filter="gasto" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center rounded-full bg-surface-container text-on-surface-variant px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-high">
+          <span data-design-text-token="label-lg">Gastos</span>
+        </button>
+      </section>
+
+      <!-- Transaction Feed -->
+      <section aria-label="Lista de movimientos" class="flex flex-col">
+        <ul id="transactions-list" class="divide-y divide-outline-variant/40">
+          <!-- Populated by JS -->
+        </ul>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Navigation (Identical Shell) -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 left-0 right-0 z-20 px-page-margin pb-gutter-md pt-gutter-xs bg-surface/95 border-t border-outline-variant/30 max-w-md mx-auto">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+        <div role="tablist" aria-label="Vistas principales" class="grid grid-cols-3 gap-gutter-xs rounded-full bg-surface-container-low p-1 border border-outline-variant/40">
+          <a role="tab" id="tab-resumen" aria-selected="false" href="index.html" class="flex items-center justify-center gap-gutter-xs rounded-full text-on-surface-variant py-2.5 px-2 font-label text-body-sm transition-colors duration-state-change ease-state-change hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            <span data-design-text-token="body-sm">Resumen</span>
+          </a>
+          <a role="tab" id="tab-historial" aria-selected="true" href="historial.html" class="flex items-center justify-center gap-gutter-xs rounded-full bg-inverse-surface text-inverse-on-surface py-2.5 px-2 font-label text-body-sm transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="body-sm">Historial</span>
+          </a>
+          <a role="tab" id="tab-ajustes" aria-selected="false" href="ajustes.html" class="flex items-center justify-center gap-gutter-xs rounded-full text-on-surface-variant py-2.5 px-2 font-label text-body-sm transition-colors duration-state-change ease-state-change hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+            <span data-design-text-token="body-sm">Ajustes</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'naranja_finanzas_v1';
+
+      const defaultTransactions = [
+        { id: 1, type: 'gasto', concept: 'Mercado San Juan', amount: 420.00, method: 'efectivo', apartado: 'Súper', date: '10 DIC · 11:20' },
+        { id: 2, type: 'gasto', concept: 'Gasolina Shell', amount: 650.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '09 DIC · 18:45' },
+        { id: 3, type: 'ingreso', concept: 'Pago proyecto diseño', amount: 12000.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '08 DIC · 10:15' },
+        { id: 4, type: 'gasto', concept: 'Café Punta del Cielo', amount: 145.00, method: 'efectivo', apartado: 'Ocio', date: '07 DIC · 16:30' },
+        { id: 5, type: 'gasto', concept: 'Internet fibra óptica', amount: 590.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '05 DIC · 09:00' }
+      ];
+
+      function loadTransactions() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed.transactions)) return parsed.transactions;
+          }
+        } catch (e) {}
+        return defaultTransactions;
+      }
+
+      function formatMXN(num) {
+        return '$' + Number(num).toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      }
+
+      let activeFilter = 'todos';
+      const transactions = loadTransactions();
+      const listEl = document.getElementById('transactions-list');
+      const incomeEl = document.getElementById('income-total');
+      const expenseEl = document.getElementById('expense-total');
+
+      function render() {
+        let totalIn = 0;
+        let totalOut = 0;
+        transactions.forEach((t) => {
+          if (t.type === 'ingreso') totalIn += t.amount;
+          if (t.type === 'gasto') totalOut += t.amount;
+        });
+        incomeEl.textContent = '+' + formatMXN(totalIn);
+        expenseEl.textContent = '-' + formatMXN(totalOut);
+
+        const filtered = transactions.filter((t) => {
+          if (activeFilter === 'todos') return true;
+          if (activeFilter === 'tarjeta' || activeFilter === 'efectivo') return t.method === activeFilter;
+          return t.type === activeFilter;
+        });
+
+        listEl.innerHTML = '';
+        if (filtered.length === 0) {
+          listEl.innerHTML = `
+            <li class="py-gutter-xl text-center flex flex-col items-center gap-gutter-xs">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sin movimientos aquí</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Prueba otro filtro o registra un movimiento en Resumen.</p>
+            </li>
+          `;
+          return;
+        }
+
+        filtered.forEach((t) => {
+          const isIncome = t.type === 'ingreso';
+          const isAjuste = t.type === 'ajuste';
+          const sign = isIncome ? '+' : (isAjuste ? '' : '-');
+          const amountColor = isIncome ? 'text-success' : (isAjuste ? 'text-on-surface' : 'text-error');
+          const methodIcon = t.method === 'tarjeta' ? 'credit_card' : 'payments';
+          const methodLabel = t.method === 'tarjeta' ? 'Tarjeta' : 'Efectivo';
+
+          const li = document.createElement('li');
+          li.className = 'py-gutter-md flex items-center justify-between gap-gutter-md';
+          li.innerHTML = `
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">${methodIcon}</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">${t.concept}</p>
+                <div class="flex items-center gap-gutter-xs flex-wrap">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary">${t.apartado}</span>
+                  <span class="text-on-surface-variant" aria-hidden="true">·</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">${methodLabel}</span>
+                  <span class="text-on-surface-variant" aria-hidden="true">·</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">${t.date}</span>
+                </div>
+              </div>
+            </div>
+            <p data-design-text-token="title-md" class="font-title text-title-md ${amountColor} tabular-nums shrink-0">
+              ${sign}${formatMXN(t.amount)}
+            </p>
+          `;
+          listEl.appendChild(li);
+        });
+      }
+
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeFilter = chip.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach((c) => {
+            const active = c.dataset.filter === activeFilter;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.className = active
+              ? 'filter-chip shrink-0 inline-flex items-center rounded-full bg-inverse-surface text-inverse-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change'
+              : 'filter-chip shrink-0 inline-flex items-center rounded-full bg-surface-container text-on-surface-variant px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-high';
+          });
+          render();
+        });
+      });
+
+      render();
+
+      try {
+        if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+          navigator.serviceWorker.register('../../sw.js');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>
