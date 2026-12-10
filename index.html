@@ -315,20 +315,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const STORAGE_KEY = 'naranja_finanzas_v1';
 
       const defaultState = {
-        tarjeta: 11340.00,
-        efectivo: 3480.00,
+        tarjeta: 0.00,
+        efectivo: 0.00,
         apartados: [
-          { id: 'Gastos Fijos', icon: 'home', balance: 5800.00, budget: 6500.00, preferred: 'Tarjeta' },
-          { id: 'Súper', icon: 'shopping_basket', balance: 2450.00, budget: 3500.00, preferred: 'Mixto' },
-          { id: 'Ocio', icon: 'local_cafe', balance: 1190.00, budget: 2000.00, preferred: 'Efectivo' },
-          { id: 'Fondo Emergencia', icon: 'shield', balance: 5380.00, budget: 6000.00, preferred: 'Tarjeta' }
+          
         ],
         transactions: [
-          { id: 1, type: 'gasto', concept: 'Mercado San Juan', amount: 420.00, method: 'efectivo', apartado: 'Súper', date: '10 DIC · 11:20' },
-          { id: 2, type: 'gasto', concept: 'Gasolina Shell', amount: 650.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '09 DIC · 18:45' },
-          { id: 3, type: 'ingreso', concept: 'Pago proyecto diseño', amount: 12000.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '08 DIC · 10:15' },
-          { id: 4, type: 'gasto', concept: 'Café Punta del Cielo', amount: 145.00, method: 'efectivo', apartado: 'Ocio', date: '07 DIC · 16:30' },
-          { id: 5, type: 'gasto', concept: 'Internet fibra óptica', amount: 590.00, method: 'tarjeta', apartado: 'Gastos Fijos', date: '05 DIC · 09:00' }
+          
         ]
       };
 
